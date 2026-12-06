@@ -5,8 +5,8 @@
     "praxen": {
       "repo": "open-agent-ai-security/praxen",
       "views": {
-        "count": 116,
-        "uniques": 70,
+        "count": 112,
+        "uniques": 65,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -837,12 +837,17 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 8,
             "uniques": 7
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 4,
+            "uniques": 4
           }
         ]
       },
       "clones": {
-        "count": 404,
-        "uniques": 128,
+        "count": 363,
+        "uniques": 122,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -1673,6 +1678,11 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 15,
             "uniques": 9
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 7,
+            "uniques": 6
           }
         ]
       },
@@ -1694,7 +1704,7 @@
         },
         {
           "referrer": "helpnetsecurity.com",
-          "count": 3,
+          "count": 4,
           "uniques": 3
         },
         {
@@ -1711,8 +1721,8 @@
       "paths": [
         {
           "path": "/open-agent-ai-security/praxen",
-          "count": 54,
-          "uniques": 36
+          "count": 56,
+          "uniques": 37
         },
         {
           "path": "/open-agent-ai-security/praxen/tree/main",
@@ -1750,12 +1760,12 @@
           "uniques": 2
         },
         {
-          "path": "/open-agent-ai-security/praxen/tree/main/docs",
+          "path": "/open-agent-ai-security/praxen/commits",
           "count": 2,
-          "uniques": 2
+          "uniques": 1
         },
         {
-          "path": "/open-agent-ai-security/praxen/commits",
+          "path": "/open-agent-ai-security/praxen/insights",
           "count": 2,
           "uniques": 1
         }
@@ -1838,8 +1848,8 @@
     "observra": {
       "repo": "open-agent-ai-security/observra",
       "views": {
-        "count": 100,
-        "uniques": 60,
+        "count": 104,
+        "uniques": 62,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -2670,12 +2680,17 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 10,
             "uniques": 7
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 5,
+            "uniques": 5
           }
         ]
       },
       "clones": {
-        "count": 128,
-        "uniques": 66,
+        "count": 122,
+        "uniques": 64,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -3506,14 +3521,19 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 19,
             "uniques": 11
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 5,
+            "uniques": 5
           }
         ]
       },
       "referrers": [
         {
           "referrer": "Google",
-          "count": 26,
-          "uniques": 21
+          "count": 27,
+          "uniques": 22
         },
         {
           "referrer": "github.com",
@@ -3531,13 +3551,13 @@
           "uniques": 2
         },
         {
-          "referrer": "teams.public.onecdn.static.microsoft",
+          "referrer": "Bing",
           "count": 2,
           "uniques": 1
         },
         {
-          "referrer": "Bing",
-          "count": 1,
+          "referrer": "teams.public.onecdn.static.microsoft",
+          "count": 2,
           "uniques": 1
         },
         {
@@ -3554,8 +3574,8 @@
       "paths": [
         {
           "path": "/open-agent-ai-security/observra",
-          "count": 72,
-          "uniques": 53
+          "count": 76,
+          "uniques": 55
         },
         {
           "path": "/open-agent-ai-security/observra/pulls",
@@ -3565,11 +3585,6 @@
         {
           "path": "/open-agent-ai-security/observra/commits/main",
           "count": 5,
-          "uniques": 2
-        },
-        {
-          "path": "/open-agent-ai-security/observra/issues",
-          "count": 2,
           "uniques": 2
         },
         {
@@ -3590,6 +3605,11 @@
         {
           "path": "/open-agent-ai-security/observra/tree/main",
           "count": 2,
+          "uniques": 1
+        },
+        {
+          "path": "/open-agent-ai-security/observra/blob/4ffc8e468372c642f656c7549c5c6f7ff1a5562c/tests/test_senders/test_exabeam_sender.py",
+          "count": 1,
           "uniques": 1
         },
         {
@@ -4348,12 +4368,17 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       },
       "clones": {
-        "count": 37,
-        "uniques": 17,
+        "count": 38,
+        "uniques": 18,
         "days": [
           {
             "timestamp": "2026-07-17T00:00:00Z",
@@ -5059,6 +5084,11 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 5,
             "uniques": 4
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 5,
+            "uniques": 3
           }
         ]
       },
@@ -5094,8 +5124,8 @@
     "raffkin": {
       "repo": "open-agent-ai-security/raffkin",
       "views": {
-        "count": 53,
-        "uniques": 19,
+        "count": 54,
+        "uniques": 20,
         "days": [
           {
             "timestamp": "2026-09-10T00:00:00Z",
@@ -5526,12 +5556,17 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 4,
             "uniques": 3
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 1,
+            "uniques": 1
           }
         ]
       },
       "clones": {
-        "count": 563,
-        "uniques": 107,
+        "count": 514,
+        "uniques": 99,
         "days": [
           {
             "timestamp": "2026-09-10T00:00:00Z",
@@ -5962,6 +5997,11 @@
             "timestamp": "2026-12-04T00:00:00Z",
             "count": 29,
             "uniques": 10
+          },
+          {
+            "timestamp": "2026-12-05T00:00:00Z",
+            "count": 26,
+            "uniques": 10
           }
         ]
       },
@@ -6034,12 +6074,12 @@
           "uniques": 1
         },
         {
-          "path": "/open-agent-ai-security/raffkin/pull/326",
+          "path": "/open-agent-ai-security/raffkin/issues/121",
           "count": 1,
           "uniques": 1
         },
         {
-          "path": "/open-agent-ai-security/raffkin/pulls",
+          "path": "/open-agent-ai-security/raffkin/pull/326",
           "count": 1,
           "uniques": 1
         }
