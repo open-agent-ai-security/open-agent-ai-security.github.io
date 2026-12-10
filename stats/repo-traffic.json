@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-09",
+  "snapshot_utc": "2026-12-10",
   "window_days": 14,
   "repos": {
     "praxen": {
@@ -3720,8 +3720,8 @@
     "promptfall": {
       "repo": "open-agent-ai-security/promptfall",
       "views": {
-        "count": 5,
-        "uniques": 5,
+        "count": 4,
+        "uniques": 4,
         "days": [
           {
             "timestamp": "2026-07-17T00:00:00Z",
@@ -4442,12 +4442,17 @@
             "timestamp": "2026-12-07T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-08T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       },
       "clones": {
-        "count": 38,
-        "uniques": 18,
+        "count": 37,
+        "uniques": 17,
         "days": [
           {
             "timestamp": "2026-07-17T00:00:00Z",
@@ -5168,6 +5173,11 @@
             "timestamp": "2026-12-07T00:00:00Z",
             "count": 1,
             "uniques": 1
+          },
+          {
+            "timestamp": "2026-12-08T00:00:00Z",
+            "count": 1,
+            "uniques": 1
           }
         ]
       },
@@ -5181,8 +5191,8 @@
       "paths": [
         {
           "path": "/open-agent-ai-security/promptfall",
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         }
       ],
       "releases": [
