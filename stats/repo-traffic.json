@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-10",
+  "snapshot_utc": "2026-12-11",
   "window_days": 14,
   "repos": {
     "praxen": {
@@ -1878,7 +1878,7 @@
       "repo": "open-agent-ai-security/observra",
       "views": {
         "count": 79,
-        "uniques": 51,
+        "uniques": 48,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -2729,12 +2729,17 @@
             "timestamp": "2026-12-08T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-09T00:00:00Z",
+            "count": 3,
+            "uniques": 3
           }
         ]
       },
       "clones": {
-        "count": 122,
-        "uniques": 59,
+        "count": 115,
+        "uniques": 55,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -3585,6 +3590,11 @@
             "timestamp": "2026-12-08T00:00:00Z",
             "count": 14,
             "uniques": 8
+          },
+          {
+            "timestamp": "2026-12-09T00:00:00Z",
+            "count": 8,
+            "uniques": 7
           }
         ]
       },
@@ -3596,18 +3606,18 @@
         },
         {
           "referrer": "github.com",
-          "count": 9,
+          "count": 11,
           "uniques": 6
         },
         {
           "referrer": "open-agent-ai-security.github.io",
-          "count": 4,
-          "uniques": 4
+          "count": 2,
+          "uniques": 2
         },
         {
           "referrer": "search.brave.com",
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         {
           "referrer": "Bing",
@@ -3634,7 +3644,7 @@
         {
           "path": "/open-agent-ai-security/observra",
           "count": 60,
-          "uniques": 45
+          "uniques": 42
         },
         {
           "path": "/open-agent-ai-security/observra/pulls",
