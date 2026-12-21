@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-20",
+  "snapshot_utc": "2026-12-21",
   "packages": {
     "observra": {
       "package": "observra",
@@ -727,6 +727,10 @@
         {
           "date": "2026-12-19",
           "downloads": 25
+        },
+        {
+          "date": "2026-12-20",
+          "downloads": 43
         }
       ],
       "releases": [
