@@ -5,8 +5,8 @@
     "praxen": {
       "repo": "open-agent-ai-security/praxen",
       "views": {
-        "count": 103,
-        "uniques": 61,
+        "count": 109,
+        "uniques": 67,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -942,12 +942,17 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 6,
             "uniques": 6
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 6,
+            "uniques": 6
           }
         ]
       },
       "clones": {
-        "count": 367,
-        "uniques": 150,
+        "count": 345,
+        "uniques": 144,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -1883,6 +1888,11 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 16,
             "uniques": 9
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 5,
+            "uniques": 5
           }
         ]
       },
@@ -1894,8 +1904,8 @@
         },
         {
           "referrer": "Google",
-          "count": 1,
-          "uniques": 1
+          "count": 3,
+          "uniques": 3
         },
         {
           "referrer": "app.raindrop.io",
@@ -1911,8 +1921,8 @@
       "paths": [
         {
           "path": "/open-agent-ai-security/praxen",
-          "count": 26,
-          "uniques": 16
+          "count": 28,
+          "uniques": 18
         },
         {
           "path": "/open-agent-ai-security/praxen/blob/main/CHANGELOG.md",
@@ -1930,9 +1940,19 @@
           "uniques": 1
         },
         {
+          "path": "/open-agent-ai-security/praxen/blob/main/docs/challenging-findings.md",
+          "count": 3,
+          "uniques": 3
+        },
+        {
           "path": "/open-agent-ai-security/praxen/pull/279",
           "count": 3,
           "uniques": 1
+        },
+        {
+          "path": "/open-agent-ai-security/praxen/blob/main/CODE_OF_CONDUCT.md",
+          "count": 2,
+          "uniques": 2
         },
         {
           "path": "/open-agent-ai-security/praxen/blob/main/LICENSE",
@@ -1946,16 +1966,6 @@
         },
         {
           "path": "/open-agent-ai-security/praxen/blob/main/SECURITY.md",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "path": "/open-agent-ai-security/praxen/blob/main/docs/RAISE.md",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "path": "/open-agent-ai-security/praxen/blob/main/docs/challenging-findings.md",
           "count": 2,
           "uniques": 2
         }
@@ -2042,8 +2052,8 @@
     "observra": {
       "repo": "open-agent-ai-security/observra",
       "views": {
-        "count": 55,
-        "uniques": 26,
+        "count": 54,
+        "uniques": 28,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -2979,12 +2989,17 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 3,
             "uniques": 3
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 2,
+            "uniques": 2
           }
         ]
       },
       "clones": {
-        "count": 206,
-        "uniques": 85,
+        "count": 185,
+        "uniques": 81,
         "days": [
           {
             "timestamp": "2026-06-22T00:00:00Z",
@@ -3920,6 +3935,11 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 15,
             "uniques": 9
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 3,
+            "uniques": 2
           }
         ]
       },
@@ -3953,7 +3973,7 @@
       "paths": [
         {
           "path": "/open-agent-ai-security/observra",
-          "count": 24,
+          "count": 21,
           "uniques": 13
         },
         {
@@ -3982,17 +4002,17 @@
           "uniques": 1
         },
         {
+          "path": "/open-agent-ai-security/observra/blob/main/README.md",
+          "count": 2,
+          "uniques": 2
+        },
+        {
           "path": "/open-agent-ai-security/observra/releases",
           "count": 2,
           "uniques": 2
         },
         {
           "path": "/open-agent-ai-security/observra/blob/main/CHANGELOG.md",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/open-agent-ai-security/observra/blob/main/README.md",
           "count": 1,
           "uniques": 1
         },
@@ -4852,12 +4872,17 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       },
       "clones": {
-        "count": 41,
-        "uniques": 18,
+        "count": 43,
+        "uniques": 19,
         "days": [
           {
             "timestamp": "2026-07-17T00:00:00Z",
@@ -5668,6 +5693,11 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 5,
             "uniques": 4
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 6,
+            "uniques": 3
           }
         ]
       },
@@ -5703,8 +5733,8 @@
     "raffkin": {
       "repo": "open-agent-ai-security/raffkin",
       "views": {
-        "count": 80,
-        "uniques": 26,
+        "count": 79,
+        "uniques": 25,
         "days": [
           {
             "timestamp": "2026-09-10T00:00:00Z",
@@ -6240,12 +6270,17 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 2,
             "uniques": 2
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       },
       "clones": {
-        "count": 238,
-        "uniques": 75,
+        "count": 236,
+        "uniques": 73,
         "days": [
           {
             "timestamp": "2026-09-10T00:00:00Z",
@@ -6781,6 +6816,11 @@
             "timestamp": "2026-12-25T00:00:00Z",
             "count": 12,
             "uniques": 5
+          },
+          {
+            "timestamp": "2026-12-26T00:00:00Z",
+            "count": 11,
+            "uniques": 8
           }
         ]
       },
